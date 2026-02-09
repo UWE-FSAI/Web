@@ -435,13 +435,13 @@ body {
 
 .sponsors-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 2rem;
+  grid-template-columns: repeat(4, minmax(200px, 1fr));
+  gap: 1.5rem;
 }
 
 .sponsor-card {
   background-color: var(--light-gray);
-  padding: 2rem;
+  padding: 1.5rem;
   border-radius: 8px;
   text-align: center;
   transition: transform 0.3s ease;
@@ -453,15 +453,20 @@ body {
 
 .sponsor-logo {
   width: 100%;
-  height: 100px;
-  background-color: var(--black);
+  height: 110px;
+  background-color: var(--white);
   display: flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 1rem;
   border-radius: 4px;
-  color: var(--white);
-  font-weight: 600;
+  padding: 0.75rem;
+}
+
+.sponsor-logo img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
 }
 
 .sponsor-card h3 {
@@ -631,6 +636,18 @@ body {
 }
 
 /* Responsive Design */
+@media (max-width: 1200px) {
+  .sponsors-grid {
+    grid-template-columns: repeat(3, minmax(200px, 1fr));
+  }
+}
+
+@media (max-width: 1024px) {
+  .sponsors-grid {
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+  }
+}
+
 @media (max-width: 768px) {
   .navbar {
     padding: 1rem 0;
